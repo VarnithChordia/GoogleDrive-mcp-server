@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "gdrive-mcp-server"
+version = "0.1.0"
+description = "An MCP server that searches Google Drive with OCR, PDF parsing, and semantic search"
+authors = ["Varnith Chordia <varnith1@gmail.com>"]
+license = "MIT"
+
+packages = [{ include = "*", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "3.12.8"
+mcp = "1.13.1"
+google-api-python-client = "2.149.0"
+google-auth = "2.35.0"
+google-auth-oauthlib = "1.2.1"
+google-cloud-vision = "3.8.0"
+PyPDF2 = "3.0.1"
+fastapi = "0.115.0"
+uvicorn = "0.31.1"
+fastmcp="2.11.3"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
