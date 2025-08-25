@@ -13,17 +13,19 @@ It is built with FastMCP, uses Google OAuth for authentication, and supports OCR
 ---
 
 ##  Project Structure
-
+```
+.
 ├── src/
 │   ├── server.py           # Entry point, starts the FastMCP server
 │   ├── tools.py            # MCP tools (gdrive_search, read_file, etc.)
 │   ├── auth.py             # Google OAuth / service account handling
 │   ├── file_utils.py       # Helpers for reading Drive files, PDFs, images
 │   └── config.py           # Config (scopes, constants)
-├── requirements.txt / pyproject.toml
+├── pyproject.toml / requirements.txt
 ├── README.md
 └── .gitignore
 
+```
 ---
 
 ## Authentication
@@ -40,7 +42,7 @@ There are **two auth modes**:
    - Requires a service account key JSON.  
    - The service account must have access to the Drive files (share files/folders with its email).
 
-> Sensitive documents: No file content is stored locally; OCR results are streamed in-memory.
+> Sensitive documents: No file content is stored locally; 
 
 ---
 
@@ -67,7 +69,7 @@ poetry install
 poetry run python src/server.py
 
 
-## ⚙️ Configuring MCP Desktop Claude
+## Configuring MCP Desktop Claude
 
 To connect this server with **MCP Desktop (Claude)**, update your Claude config file (usually located at `~/.mcp/config.json`) to include the `gdrive` server.
 
